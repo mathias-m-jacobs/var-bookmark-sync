@@ -1,0 +1,1 @@
+Reads JSON Lines exported from a bookmark sync service, extracts custom CSS variable declarations, and commits key=value output via atomic temp rename.
